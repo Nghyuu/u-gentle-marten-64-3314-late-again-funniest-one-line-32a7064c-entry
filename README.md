@@ -1,19 +1,15 @@
-# Late Again — Parrot Alarm Excuse
+# Late Again: Funniest One-Line Excuse — Entry 3
 
-[![Bounty](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c.svg)](https://make.fun/bounty/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c)
-[![Rank](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/Nghyuu/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c-entry/rank.svg)](https://make.fun/bounty/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c)
-[![Reward](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/Nghyuu/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c-entry/reward.svg)](https://make.fun/bounty/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c)
+[![make.fun · u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c.svg)](https://make.fun/bounty/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c)
+[![rank](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/Nghyuu/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c-entry/rank.svg)](https://make.fun/bounty/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/leaderboard)
+[![reward](https://make.fun/badge/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c/Nghyuu/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c-entry/reward.svg)](https://make.fun/bounty/u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c)
 
-My entry for the "late again" funniest one-line excuse bounty:
+A deadpan one-line excuse for being late to work: "My smart lock updated overnight and now needs a password, a fingerprint, and a short interview before it lets me out of the house."
 
-> My neighbour's parrot learned my alarm sound and has been cancelling it at dawn, so I slept through every warning.
+The program writes that single line to `entry.txt` in the output directory.
 
-## How to run
+## Run it
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/path/to/output npx tsx main.ts
+MAKEFUN_OUTPUT_DIR=/path/to/output node main.ts
 ```
-
-This writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` with no trailing
-newline. `MAKEFUN_OUTPUT_DIR` must be set — the program throws if it is
-missing rather than falling back to another directory.
